@@ -1,0 +1,472 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* { /*Visu elementu noklusējuma stili */
+  margin: 0; /* Noņem ārējos atstarpes (margin) */
+  padding: 0; /* Noņem iekšējos atstarpes (padding) */
+}
+
+body,html {  /* Attiecas uz visu lapu */
+    font-family: Poppins, sans-serif;
+    height: 100%; 
+    color: #fff; 
+    font-size: 16px;  
+}
+
+.nav_item {
+    color: #fff; /* Navigācijas vienumu krāsa */
+}
+
+a {
+    text-decoration: none; /* Noņem apakšsvītru saitēm */
+}
+
+img {
+    max-width: 100%; /* Attēli nepārsniedz konteinera platumu */
+}
+
+.Wrapper { /* Galvenais wrapper (fona apvalks) */
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(74, 40, 0, 1) 100%); /* градиент фона */
+    width: 100%; /* Pilna platuma fons */
+}
+
+.container {
+    width: 1200px; /* Maksimālais platums */
+    margin: 0 auto; /* Centrē lapā */
+}
+
+header {
+    padding:50px 0; /* Atstarpes augšā un apakšā */
+}
+
+header .logo,
+footer .block .Logo { /* Galvenais un footer logotips */
+    text-transform: uppercase; /* Teksts lielajiem burtiem */
+    font-size: 29px; /* fonta izmers */
+    font-weight: 800; /* biezums */
+}
+
+header nav {
+    float:right; /* novietots pa labi*/
+    width: 50%; /* aizņem pusi konteinera */
+}
+
+header nav ul {
+    list-style:none; /* Noņem saraksta aizzīmes*/
+    display: flex; /* Flexbox rinda */
+    justify-content: space-between; /* Vienmērīgi izvietoti */
+    z-index: 2; /* Slāņa kārtība */
+    position: relative; /* Ļauj mainīt pozīciju */
+}
+
+header nav ul li { 
+    display: inline-block; /* horizontala izvietošana  */
+}
+header nav ul li a {
+    color:#fff; /* linku krāsa */
+}
+
+header nav ul li:not(.active):not(.btn) a:hover {
+    border-bottom: 5px solid #DC7000; /* Apakšējā līnija hover stāvoklī */
+
+}
+
+         /* кнопка */
+
+header nav ul li.btn a { /* Poga navigācijā */
+    background: #DC7000; /* Oranžs fons */
+    padding: 15px 25px; /* Atstarpes */
+    border-radius: 50px; /* Apaļas malas */
+    transition:  all 500ms ease; /* Pāreja */
+}
+header nav ul li.btn a:hover { /* при наведении  */
+    background: #d30a0a; /* цвет кнопки при наведении */
+}
+
+
+/* активный пункт меню */
+
+header nav ul li.active::after { /* Aktīvais menu */
+    content: ""; /* Tukšs elements */
+    display:block; /* Bloka elements */
+    width:50px; /* platums */
+    height:5px; /* augstums */
+    background:#DC7000; /* krasa */
+    border-radius: 15px; /* Apaļas malas */
+    margin-top: 10px; /* Atstarpe no augšas */
+    position: relative; /*pozicianesana lai objektu novietotu pa labi vai kur citur*/
+    right: 10px; 
+}
+
+.hero {
+    padding-bottom: 100px; /* Apakšējā atstarpe */
+    position: relative;  /* Pozicionēšana */
+    z-index: 1; /* Slānis */
+
+}
+
+.hero--info {
+    width: 530px; /* Platums */
+    padding-top: 70px; /* Atstarpe no augšas */
+}
+.hero--info h2 {
+    color: #DC7000;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    position: relative;
+    right: 3px;
+}
+
+.hero--info h1 {
+    font-size: 50px;
+    color:#fff;
+    font-style: bold;
+    margin:-3px;
+}
+.hero--info p {
+    font-size: medium;
+    color: #fff;
+    margin: 30px 0 ;
+}
+
+.hero--info .btn {
+    background: #DC7000;
+    color: #fff;
+    border-radius: 50px;
+    padding: 15px 30px;
+    border: 0;
+    transition: all 500ms ease;
+    font-size: 16px;
+}
+
+.hero--info .btn:hover {
+    cursor: pointer;
+    transform:scale(1.4);
+}
+
+.hero img {
+    position: absolute;
+    top: -150px; 
+    right:0px;
+}
+/*sekcija ar spelem*/
+
+
+.section-header h3 {
+    font-weight: 600;
+    font-size: 31px;
+}
+
+
+.trending .see-all, .projects .see-all  {  /*obligati liekam komatu, ja gribam pielietot to*/
+    color: #fff;
+    background: #DC7000;
+    border-radius: 5px;
+    margin: center;
+    padding: 13px 32px;
+    float: right;
+    display: block;
+    transition: all 500ms ease;
+}
+
+.trending .see-all:hover {
+    transform: scale(1.1);
+}
+.projects .see-all:hover {
+        transform: scale(1.1);
+
+}
+
+
+.projects .see-all {
+    float: none;
+}
+
+
+
+.games {
+    display: flex; /*novieto attēlu horizontali inline bloka*/
+    justify-content: space-between;
+    width: 100%;
+    padding: 50px 0;
+ 
+}
+
+.trending .games .block {
+    display: block;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.trending .icon-fire {
+    padding: 10px;
+}
+
+.container .big-text {
+    text-align: center;
+    color:#fff ; 
+
+}
+
+.big-text {
+    color: #fff;
+    font-weight: 600;
+    font-size: 32px;
+    text-align: center;
+    padding: 50px 0;
+    width: 800px;
+}
+
+.banner h3 {
+    font-size: 31px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.banner p {
+    width:550px ; 
+    padding: 32px 0;
+    margin-bottom: 30px;
+}
+
+.banner img {
+    width:100%;
+    padding-bottom:50px;
+}
+
+/*Sekcija ar bildem*/
+
+
+.features .container h3 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.features .container p {
+    padding: 30px 0 ;
+    width: 820px;
+}
+
+
+.features {
+    background-image: url('/photo/Rectangle 5.png');
+    background-size: cover;
+    width: 100%;
+}
+
+
+
+.features p ,  .features h3 {
+    text-align: center;
+    padding: 80px 0 px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 50px;
+}
+
+.features .p {
+    text-align: center;
+    color:#d30a0a;
+
+}
+
+
+
+.features .container .block {
+    justify-content: space-between;
+    display: block;
+}
+
+.features .info{
+    display: flex; 
+    justify-content: center; /*centre objektu pa vidu*/
+    flex-wrap: wrap; /*Ja beidzas lapa viņš iet jaunā rindā*/
+
+}
+
+.features .info .block {
+    text-align:center;
+    width: 20%; 
+    margin: 30px 0;
+    padding: 30px;
+}
+
+.features .container p {
+    text-align: center;
+}
+
+/*Jauna sadala*/
+
+
+.wrapper {
+    background-image: url('photo/bd.png');
+    width: 100%; /*platums 100% */
+}
+
+
+.projects {
+    padding: 100px 0;
+}
+
+
+
+.projects h3{ 
+    font-size: 30px;
+    display: flex;
+    display: block;
+    text-align: center;
+    margin: 50px;
+    position: relative;
+    left: auto;
+    right: auto;
+}
+
+.projects p {
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px; /*atkape no malam 20px*/
+    margin-bottom: 50px; /*atkape no apaksas*/
+}
+
+.projects .images {
+    display: flex;
+    justify-content: space-around; 
+    margin-bottom: 25px;
+}
+
+
+.projects .see-all {
+    width: 70px;
+    margin: 0 auto;
+    text-align: center;
+    justify-content: center;
+
+}
+
+
+/*Apakseja dala */
+
+
+.email {
+    padding-bottom: 120px; /*atkape no apaksas*/
+}
+
+.email h3 {
+    font-size: 25px; /*'srifta biezums*/
+    margin-top: 50px; /*atkape no augsas*/
+    display: inline;
+}
+
+.email .block {   /*Seit es taisu bloku kas bus ieksa html*/
+    background: #863b0d;
+    border-radius: 10px; /*apmales apalas partaisa*/
+    margin-top: 30px; /*atkape no augsas*/
+    margin-right: 10px;
+    padding:40px 3% ; /*atkapes 40px, 3 % no malam*/
+    width:94%; /*platums bloka*/
+    font-size: 13px;
+    display: flex;
+    align-items:center;
+}
+
+.email .block h4 {
+    font-size: 30px;
+    font-weight: 300;
+    position: relative;
+    bottom:40px;
+    white-space: nowrap;
+}
+
+.email .block p {
+    width: 400px;
+    padding-top:40px ;
+    font-size: 12px 20px;
+    position: relative;
+    right:250px
+}
+.email .block input {
+    background: #fff;
+    outline: none;
+    border: 0; /*apmales input blokam*/
+    border-radius:  5px; /*apmales*/
+    width:380px; /*platums bloka*/
+    font-family:'Poppins' sans-serif ;
+    font-weight: 400;
+    padding: 20px 30px;
+    display: block;
+    justify-content: space-between;
+    z-index: 1;
+    padding-right:120px;
+  
+}
+
+.email .block button {
+    background: #DC7000;
+    cursor: pointer;
+    border: 0;
+    padding: 13px 17px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 2;
+    right:100px;
+    color:#fff
+}
+
+
+.email .block input::placeholder {
+    color: 898989
+}
+
+footer {
+   background: black;
+   padding: 50px 0;
+
+}
+
+footer .block{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+footer .block p {
+    width: 300px;
+    margin: 15px 0;
+}
+
+footer .block h4 {
+    font-weight: 500;
+    font-size: 17px;
+}
+
+footer .block ul {
+    list-style: none; /* lai neraditos ka saraksts*/
+}
+
+
+footer .block ul li {
+    margin-top: 10px 0;
+    opacity: 0,8;
+}
+
+
+footer .hr {
+    margin:30px 0;
+    border:0;
+    height: 0,6px;
+    background: silver;
+}
+
+footer > p {
+    text-align: center;
+    margin-top: 15px;
+}
+    
+
+
